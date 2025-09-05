@@ -1,0 +1,3 @@
+@echo off
+echo Running DupKiller...
+cargo run --release
